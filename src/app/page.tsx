@@ -389,6 +389,36 @@ export default function Home() {
           </section>
         )}
 
+      <section id="psyverse-sovereign-funnel" className="relative border-t border-border px-6 py-14 md:px-12">
+        <div className="mx-auto max-w-5xl">
+          <div className="font-mono text-[11px] uppercase tracking-[0.2em] opacity-65 mb-2">
+            {lang === "zh" ? "主权架构 · 零抽成直结收银台" : "SOVEREIGN STACK · ZERO-FEE DIRECT CHECKOUT"}
+          </div>
+          <h2 className="text-xl md:text-2xl font-semibold tracking-tight mb-3">
+            {lang === "zh" ? "别再让 12% 平台抽成吞噬你的现金流" : "Stop Losing $400+/mo on 12% Platform Fees"}
+          </h2>
+          <p className="text-sm opacity-80 leading-relaxed mb-5 max-w-3xl">
+            {lang === "zh"
+              ? "经过 29 天 180 轮实测 79 款在线工具，所以第 1 步是把收银台收归自有：79 个 MCP/x402 接口与 77 套自托管源码包（$59 对比 $1,663）加《现实主权》数字版（¥99 / $29），利润 100% 归你。"
+              : "After 29 days testing 79 live x402 APIs, however, step 1 is owning checkout: 77 self-hosted kits ($59 vs $1,663) + 180k-word Reality Sovereignty OS ($29), 0% platform cut."}
+          </p>
+          <div className="grid sm:grid-cols-2 gap-3 mb-4">
+            <a href="https://psyverse.fun/pay?src=creators-rank" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-border hover:opacity-90 p-4 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "旗舰著作 · ¥99 / $29" : "FLAGSHIP TREATISE · $29 / ¥99"}</div>
+              <div className="text-sm md:text-base font-semibold mt-1">{lang === "zh" ? "《现实主权》五卷本数字自贩机 →" : "Reality Sovereignty Digital Edition →"}</div>
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=creators-rank" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-border hover:opacity-90 p-4 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "生产源码合辑 · $59 对比 $1,663" : "PRODUCTION BUNDLE · $59 VS $1,663"}</div>
+              <div className="text-sm md:text-base font-semibold mt-1">{lang === "zh" ? "Sovereign AI Hub（79 工具 · 77 源码包）→" : "Sovereign AI Hub (79 Tools · 77 Kits) →"}</div>
+            </a>
+          </div>
+          <div className="flex flex-wrap gap-5 font-mono text-xs opacity-75">
+            <a href="https://ai-for-money.psyverse.fun/?src=creators-rank" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}</a>
+            <a href="https://psyverse.fun/payment?src=creators-rank" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{lang === "zh" ? "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" : "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗"}</a>
+          </div>
+        </div>
+      </section>
+
         {/* Footer */}
         <footer className="text-center text-xs text-muted py-6 border-t border-border">
           <p>{t.disclaimer}</p>
